@@ -159,3 +159,4 @@ See the LICENSES.md file for copies of the referenced licenses.
 
 [mocha]:        http://mochajs.org/
 [qunit]:        http://docs.jquery.com/QUnit
+
